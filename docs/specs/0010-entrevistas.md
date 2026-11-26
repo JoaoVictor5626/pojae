@@ -1,4 +1,4 @@
-# Spec 0012: Entrevistas com candidatos
+# Spec 0010: Entrevistas com candidatos
 
 - **Status:** Proposto
 - **Requisitos:** RF-17 e RF-18 do [PRD 0001](../prd/0001-pojae.md), RNF-07, RNF-10, RS08, RS11 e RS012

@@ -1,4 +1,4 @@
-# Spec 0015: Auditoria, retenção e recuperação de dados
+# Spec 0013: Auditoria, retenção e recuperação de dados
 
 - **Status:** Proposto
 - **Requisitos:** RNF-08, RNF-12, RNF-13, requisitos de segurança RS01 a RS11 e RS012 do [PRD 0001](../prd/0001-pojae.md)

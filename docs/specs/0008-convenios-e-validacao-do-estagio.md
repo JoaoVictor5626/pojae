@@ -1,4 +1,4 @@
-# Spec 0010: Convênios e validações do estágio
+# Spec 0008: Convênios e validações do estágio
 
 - **Status:** Proposto
 - **Requisitos:** RF-09, RF-10, RF-20 e RF-21 do [PRD 0001](../prd/0001-pojae.md), RS05, RS06, RS11 e RS012

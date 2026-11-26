@@ -1,4 +1,4 @@
-# Spec 0011: Notificações de vagas, entrevistas e prazos
+# Spec 0009: Notificações de vagas, entrevistas e prazos
 
 - **Status:** Proposto
 - **Requisitos:** RF-12 e RF-19 do [PRD 0001](../prd/0001-pojae.md), RNF-10, RS07 e RS012

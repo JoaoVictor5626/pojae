@@ -15,7 +15,7 @@ flowchart LR
     Redirect --> Resposta
 ```
 
-## Controllers (`<app>/controller/`)
+## Controllers (`controller/`)
 
 - Toda classe de controller usa `@Controller` ou `@RestController` do Spring MVC.
 - Implemente apenas os métodos HTTP necessários (`@GetMapping`, `@PostMapping`).
@@ -25,18 +25,18 @@ flowchart LR
 - O controller não contém regra de negócio nem acessa o Spring Data JPA diretamente.
 - A sessão HTTP é lida pelo controller; os services recebem o identificador e o perfil autenticados e verificam no servidor o vínculo com o recurso, conforme as [ADRs 0005](adr/0005-autenticacao-por-sessao-http.md) e [0006](adr/0006-autorizacao-por-perfil-e-vinculo.md).
 
-## Validações (`<app>/dto/`)
+## Validações (`dto/`)
 
 - Validam o formato da entrada e transportam os dados da requisição.
 - A gravação é feita pelo service, sem gravação direta pelo controller.
 
-## Services (`<app>/service/`)
+## Services (`<service/`)
 
 - Toda regra de negócio fica aqui, incluindo validações de negócio e consultas ao Spring Data JPA.
 - Services não recebem objetos de requisição HTTP nem retornam respostas HTTP.
 - Falhas são comunicadas por exceções de domínio (`<app>/exception/`), que o controller converte em respostas HTTP.
 
-## Entidades (`<app>/model/`)
+## Entidades (`model/`)
 
 - Definem campos, relacionamentos e metadados, sem regra de negócio.
 

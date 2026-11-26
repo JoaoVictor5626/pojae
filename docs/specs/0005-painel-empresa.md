@@ -1,4 +1,4 @@
-# Spec 0007: Ofertas de vagas e painel da empresa
+# Spec 0005: Ofertas de vagas e painel da empresa
 
 - **Status:** Proposto
 - **Requisitos:** RF-04, RF-06 e RF-07 do [PRD 0001](../prd/0001-pojae.md)

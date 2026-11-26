@@ -1,4 +1,4 @@
-# Spec 0014: Recuperação de acesso e redefinição de senha
+# Spec 0012: Recuperação de acesso e redefinição de senha
 
 - **Status:** Proposto
 - **Requisitos:** RF-23 do [PRD 0001](../prd/0001-pojae.md), RNF-06, RS09

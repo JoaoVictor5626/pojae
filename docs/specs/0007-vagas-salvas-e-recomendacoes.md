@@ -1,4 +1,4 @@
-# Spec 0009: Vagas salvas e recomendações
+# Spec 0007: Vagas salvas e recomendações
 
 - **Status:** Proposto
 - **Requisitos:** RF-14 e RF-15 do [PRD 0001](../prd/0001-pojae.md), RNF-01, RNF-07, RS07 e RS11

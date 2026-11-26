@@ -1,4 +1,4 @@
-# Spec 0006: Candidaturas
+# Spec 0004: Candidaturas
 
 - **Status:** Proposto
 - **Requisitos:** RF-05, RF-08, RF-13 e RF-16 do [PRD 0001](../prd/0001-pojae.md)
