@@ -164,12 +164,14 @@
                         placeholder="Buscar por ID, título ou curso..."
                         class="w-full bg-slate-50 border border-slate-200 rounded-xl pl-9 pr-3.5 py-2 text-xs font-medium focus:outline-none focus:border-pojae-600">
                 </div>
-                <select id="filter-type" onchange="renderVacancies()"
-                    class="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-700 focus:outline-none focus:border-pojae-600">
-                    <option value="ALL">Todos os Tipos</option>
-                    <option value="1">1 - Estágio</option>
-                    <option value="2">2 - Jovem Aprendiz</option>
-                </select>
+                <div class="sm:w-48">
+                    <select id="filter-type" onchange="renderVacancies()"
+                        class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-xs font-semibold text-slate-700 focus:outline-none focus:border-pojae-600">
+                        <option value="ALL">Todos os Tipos</option>
+                        <option value="1">Estágio</option>
+                        <option value="2">Jovem Aprendiz</option>
+                    </select>
+                </div>
             </div>
         </div>
 
@@ -183,6 +185,7 @@
 
     <!-- Script de Inclusão dos Componentes Modulares -->
     <script src="./assets/js/partials.js"></script>
+    <script src="./assets/js/custom-select.js"></script>
 
 
     <!-- MODAL 1: VISUALIZAÇÃO COMPLETA DOS DETALHES DA VAGA -->
@@ -230,8 +233,8 @@
                             <label class="block font-bold text-slate-700 mb-1">Tipo de Vaga *</label>
                             <select id="edit-tipo-vaga" required
                                 class="w-full bg-white border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:border-pojae-600">
-                                <option value="1">1 - Estágio (Lei 11.788/08)</option>
-                                <option value="2">2 - Jovem Aprendiz</option>
+                                <option value="1">Estágio (Lei 11.788/08)</option>
+                                <option value="2">Jovem Aprendiz</option>
                             </select>
                         </div>
                         <div class="md:col-span-6">
@@ -248,9 +251,9 @@
                             <label class="block font-bold text-slate-700 mb-1">Modalidade *</label>
                             <select id="edit-modalidade" required
                                 class="w-full bg-white border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:border-pojae-600">
-                                <option value="1">1 - Presencial</option>
-                                <option value="2">2 - Híbrido</option>
-                                <option value="3">3 - Remoto</option>
+                                <option value="1">Presencial</option>
+                                <option value="2">Híbrido</option>
+                                <option value="3">Remoto</option>
                             </select>
                         </div>
                         <div class="md:col-span-8">
@@ -338,19 +341,19 @@
                             <label class="block font-bold text-slate-700 mb-1">Setor de Atuação *</label>
                             <select id="edit-setor" required
                                 class="w-full bg-white border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:border-pojae-600">
-                                <option value="1">1 - Tecnologia da Informação (TI)</option>
-                                <option value="2">2 - Administração / Gestão</option>
-                                <option value="3">3 - Jurídico / Direito</option>
-                                <option value="4">4 - Engenharia / Arquitetura</option>
-                                <option value="5">5 - Comunicação / Marketing</option>
+                                <option value="1">Tecnologia da Informação (TI)</option>
+                                <option value="2">Administração / Gestão</option>
+                                <option value="3">Jurídico / Direito</option>
+                                <option value="4">Engenharia / Arquitetura</option>
+                                <option value="5">Comunicação / Marketing</option>
                             </select>
                         </div>
                         <div class="md:col-span-4">
                             <label class="block font-bold text-slate-700 mb-1">Escolaridade Mínima *</label>
                             <select id="edit-escolaridade" required
                                 class="w-full bg-white border border-slate-200 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:border-pojae-600">
-                                <option value="1">1 - Ensino Médio / Técnico</option>
-                                <option value="2">2 - Ensino Superior em Andamento</option>
+                                <option value="1">Ensino Médio / Técnico</option>
+                                <option value="2">Ensino Superior em Andamento</option>
                             </select>
                         </div>
                         <div class="md:col-span-4">
@@ -435,7 +438,7 @@
         </div>
     </div>
 
-    <!-- MODAL 4: GESTÃO DE CANDIDATOS INSCRITOS (ATUALIZADO COM TODOS OS CAMPOS + BOTÃO VER MAIS SOBRE) -->
+    <!-- MODAL 4: GESTÃO DE CANDIDATOS INSCRITOS -->
     <div id="modal-vacancy-candidates"
         class="fixed inset-0 bg-slate-900/70 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
         <div
