@@ -137,7 +137,7 @@
                         </select>
                     </div>
 
-                    <!-- Localidade da Vaga (Ajustado para 12 colunas enquanto o Status está comentado) -->
+                    <!-- Localidade da Vaga -->
                     <div class="md:col-span-12">
                         <label for="field-localidade" class="block text-xs font-bold text-slate-700 mb-1.5">Localidade
                             da Vaga (Bairro/Região em Maceió) *</label>
@@ -145,18 +145,6 @@
                             placeholder="Ex: Farol, Maceió - AL"
                             class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:bg-white focus:border-pojae-600 focus:ring-2 focus:ring-pojae-600/15 transition-all">
                     </div>
-
-                    <!-- Status da Vaga (Caso descomente no futuro, mude a Localidade acima de volta para md:col-span-8) -->
-                    <!-- 
-                    <div class="md:col-span-4">
-                        <label for="field-status" class="block text-xs font-bold text-slate-700 mb-1.5">Status da Publicação *</label>
-                        <select id="field-status" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:bg-white focus:border-pojae-600 focus:ring-2 focus:ring-pojae-600/15 transition-all font-semibold text-pojae-700">
-                        <option value="1">1 - Rascunho</option>
-                        <option value="2" selected>2 - Publicada</option>
-                        <option value="3">3 - Encerrada</option>
-                        </select>
-                    </div> 
-                    -->
 
                     <!-- Descrição da Vaga -->
                     <div class="md:col-span-12">
@@ -360,7 +348,6 @@
                     <div>
                         <div class="flex items-center gap-2">
                             <h2 class="text-base font-bold text-slate-900">Indicação de Orientador / Supervisor</h2>
-                            <!-- <span class="text-[10px] bg-amber-200 text-amber-900 font-mono font-bold px-2 py-0.5 rounded">RN02</span> -->
                         </div>
                         <p class="text-xs text-amber-800/80">Profissional responsável com escolaridade superior à do
                             estudante para supervisão direta.</p>
@@ -409,6 +396,7 @@
 
     <!-- Script de Inclusão dos Componentes Modulares -->
     <script src="./assets/js/partials.js"></script>
+    <script src="./assets/js/custom-select.js"></script>
 
 </body>
 </html>
