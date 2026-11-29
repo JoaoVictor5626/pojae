@@ -25,29 +25,18 @@
     <header class="bg-white/90 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-0 flex justify-between items-center h-20">
             <!-- BRAND LOGO POJAE -->
-            <a href="#" class="flex items-center gap-3 group z-50">
-                <!-- <div class="bg-gradient-to-tr from-pojae-900 via-pojae-700 to-pojae-500 text-white font-extrabold text-2xl px-3.5 py-1.5 rounded-xl shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform">
-                    POJAE
-                </div>
-                <div class="flex flex-col">
-                    <span class="text-xs font-bold text-slate-800 tracking-tight group-hover:text-pojae-600 transition">Plataforma de Oportunidades</span>
-                    <span class="text-[10px] text-slate-500 font-medium">Jovens Aprendizes e Estagiários</span>
-                </div> -->
+            <a href="index.html" class="flex items-center gap-3 group z-50">
                 <div class="logo-navbar">
-                    <img src="./assets/images/pojae-logo.png" alt="">
+                    <img src="./assets/images/pojae-logo.png" alt="POJAE Logo">
                 </div>
             </a>
 
-            <!-- LINK PARA HOME E BOTÃO CADASTRO -->
+            <!-- LINK PARA VOLTAR -->
             <div class="flex items-center gap-3">
                 <a href="pagina-intermediaria.html"
                     class="text-xs sm:text-sm font-semibold text-slate-600 hover:text-pojae-600 px-3 py-2 rounded-lg transition">
-                    <i class="fas fa-arrow-left mr-1.5"></i> Voltar <!-- ao Início -->
+                    <i class="fas fa-arrow-left mr-1.5"></i> Voltar
                 </a>
-                <!-- <button onclick="openSelectionModal()" class="bg-pojae-600 hover:bg-pojae-700 text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg shadow-md shadow-blue-600/30 transition flex items-center gap-2">
-                    <i class="fas fa-user-plus"></i>
-                    <span>Cadastrar-se</span>
-                </button> -->
             </div>
         </div>
     </header>
@@ -73,7 +62,7 @@
         <!-- FORMULÁRIO COMPLETO -->
         <form id="student-register-form" onsubmit="handleStudentRegister(event)" class="space-y-8">
 
-            <!-- BLOCo 1: DADOS PESSOAIS E CONTATO -->
+            <!-- BLOCO 1: DADOS PESSOAIS E CONTATO -->
             <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
                 <div class="flex items-center gap-3 border-b border-slate-100 pb-4">
                     <div
@@ -209,8 +198,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
                     <!-- Instituição de Ensino (ID / Referência) -->
                     <div class="md:col-span-6">
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Instituição de Ensino (ID/Ref)
-                            *</label>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Instituição de Ensino *</label>
                         <select id="field-instituicao" required
                             class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:border-pojae-600">
                             <option value="">Selecione a instituição...</option>
@@ -280,8 +268,7 @@
                     <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
                         <!-- Tipo de Habilidade (ID/Referência) -->
                         <div class="md:col-span-4">
-                            <label class="block text-[11px] font-bold text-slate-700 mb-1">Tipo de Habilidade (ID/Ref)
-                                *</label>
+                            <label class="block text-[11px] font-bold text-slate-700 mb-1">Tipo de Habilidade *</label>
                             <select id="hab-tipo"
                                 class="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-pojae-600">
                                 <option value="HARD_SKILL">Técnica / Hard Skill</option>
@@ -373,8 +360,7 @@
 
     <!-- Script de Inclusão dos Componentes Modulares -->
     <script src="./assets/js/partials.js"></script>
-
-    <!-- TODO: MOVER O JAVASCRIPT DO HTML PARA UM NOVO ARQUIVO JAVASCRIPT -->
+    <script src="./assets/js/custom-select.js"></script>
     <script src="./assets/js/cadastro-estudante.js"></script>
 </body>
 </html>
